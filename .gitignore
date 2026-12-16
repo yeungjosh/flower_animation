@@ -1,0 +1,11 @@
+# macOS / editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Sass cache (created by older Sass versions when running `sass --watch`)
+.sass-cache/
+
+# Node (the README suggests `npm i -g sass`; a local install would add these)
+node_modules/
+npm-debug.log*
